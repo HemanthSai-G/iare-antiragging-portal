@@ -11,7 +11,7 @@
     "dev": "concurrently \"node server/server.js\" \"npm --prefix client run dev\"",
     "build": "npm --prefix client run build",
     "install:all": "npm install && npm --prefix client install",
-    "cloud:build": "npm install && npm --prefix client install && npm --prefix client run build"
+    "cloud:build": "npm install --include=dev && npm --prefix client install --include=dev && npm --prefix client run build"
   },
   "engines": {
     "node": ">=22.12.0"
