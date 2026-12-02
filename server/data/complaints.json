@@ -1,0 +1,249 @@
+[
+  {
+    "id": "c-1790087438953",
+    "trackingId": "IARE-ARC-2026-3326",
+    "pin": "1580",
+    "isAnonymous": false,
+    "complainant": {
+      "fullName": "Test Fresher",
+      "rollNumber": "24951A0599",
+      "department": "Aeronautical Engineering",
+      "year": "1st Year",
+      "phone": "9876543210",
+      "email": "fresher@iare.ac.in",
+      "residenceType": "Hostel"
+    },
+    "incident": {
+      "date": "2026-09-22",
+      "time": "18:00",
+      "locationCategory": "Hostel Block",
+      "exactLocation": "Kalam Hostel Room 102",
+      "category": "Verbal Intimidation & Forcing Submissive Behavior",
+      "severity": "High",
+      "description": "Test automated verification incident for zero tolerance validation.",
+      "accusedDetails": "Two seniors from Mech 3rd year",
+      "witnesses": "Roommates",
+      "attachments": []
+    },
+    "status": "Under Investigation",
+    "priority": "High",
+    "createdAt": "2026-09-22T14:30:38.953Z",
+    "updatedAt": "2026-09-22T14:30:55.158Z",
+    "assignedTo": "Dr. K. Srinivas (HOD Aero) & Chief Warden",
+    "timeline": [
+      {
+        "stage": "Submitted",
+        "title": "Grievance Registered",
+        "timestamp": "2026-09-22T14:30:38.953Z",
+        "detail": "Identified grievance registered under student confidentiality seal.",
+        "author": "System"
+      },
+      {
+        "stage": "Under Investigation",
+        "title": "Status updated to Under Investigation",
+        "timestamp": "2026-09-22T14:30:55.158Z",
+        "detail": "Inquiry officer assigned. CCTV footage reviewed. Disciplinary committee convened.",
+        "author": "Dr. K. Srinivas (HOD Aero) & Chief Warden"
+      }
+    ],
+    "inquiryNotes": "Corridor CCTV verified. Accused seniors summoned for morning proctorial hearing.",
+    "publicUpdates": [
+      {
+        "date": "2026-09-22T14:30:38.953Z",
+        "message": "Your report has been received by the Anti-Ragging Cell. A squad officer will triage this within 2 hours."
+      },
+      {
+        "date": "2026-09-22T14:30:55.158Z",
+        "message": "Inquiry officer assigned. CCTV footage reviewed. Disciplinary committee convened."
+      }
+    ],
+    "complainantMessages": [
+      {
+        "id": "msg-1790087446928",
+        "sender": "Complainant",
+        "message": "I have additional CCTV timestamp from the hostel corridor at 18:05.",
+        "timestamp": "2026-09-22T14:30:46.928Z"
+      }
+    ]
+  },
+  {
+    "id": "c-1001",
+    "trackingId": "IARE-ARC-2026-4819",
+    "pin": "3921",
+    "isAnonymous": false,
+    "complainant": {
+      "fullName": "Karthik Verma",
+      "rollNumber": "24951A05B1",
+      "department": "Computer Science and Engineering",
+      "year": "1st Year",
+      "phone": "+91 98765 43210",
+      "email": "karthik.24cse@iare.ac.in",
+      "residenceType": "Hostel"
+    },
+    "incident": {
+      "date": "2026-09-18",
+      "time": "20:45",
+      "locationCategory": "Hostel Block",
+      "exactLocation": "Kalam Hostel, 3rd Floor Wing B Corridor",
+      "category": "Verbal Intimidation & Forcing Submissive Behavior",
+      "severity": "High",
+      "description": "A group of 3 senior students entered Wing B during study hours and demanded that 1st year students stand in attention, address them with forced formal greetings, and perform arbitrary push-ups. When questioned, they threatened academic boycotting and hostel isolation.",
+      "accusedDetails": "Two 3rd year Mechanical students and one 3rd year CSE student (known as 'Ravi' and 'Bunny')",
+      "witnesses": "Roommates in Room 314 & 316",
+      "attachments": []
+    },
+    "status": "Resolved",
+    "priority": "High",
+    "createdAt": "2026-09-18T21:30:00.000Z",
+    "updatedAt": "2026-09-20T16:00:00.000Z",
+    "assignedTo": "Sri V. Mohan Reddy (Chief Warden) & Dr. K. Srinivas",
+    "timeline": [
+      {
+        "stage": "Submitted",
+        "title": "Complaint Filed",
+        "timestamp": "2026-09-18T21:30:00.000Z",
+        "detail": "Grievance registered under Confidential Protection protocol.",
+        "author": "System"
+      },
+      {
+        "stage": "Triaged",
+        "title": "Preliminary Review & Squad Alert",
+        "timestamp": "2026-09-18T22:15:00.000Z",
+        "detail": "Night patrol squad dispatched to Kalam Hostel Wing B. Accused identified from CCTV footage at 20:42 PM.",
+        "author": "Dean of Student Affairs"
+      },
+      {
+        "stage": "Committee Convened",
+        "title": "Disciplinary Board Summoned",
+        "timestamp": "2026-09-19T10:00:00.000Z",
+        "detail": "Emergency hearing conducted in Principal's Secretariat. Accused students and their parents summoned.",
+        "author": "Proctorial Board"
+      },
+      {
+        "stage": "Action Taken",
+        "title": "Disciplinary Penalties Enforced",
+        "timestamp": "2026-09-20T16:00:00.000Z",
+        "detail": "Accused students suspended from hostel premises for the remainder of the semester, barred from campus placement drives for 1 academic year, and executed written undertakings with parents present. Formal warning issued to their respective departments.",
+        "author": "Principal & ARC Chairman"
+      }
+    ],
+    "inquiryNotes": "Case closed satisfactorily after consultation with complainant. Complainant confirmed no retaliation or further contact occurred.",
+    "publicUpdates": [
+      {
+        "date": "2026-09-19T11:00:00.000Z",
+        "message": "Disciplinary inquiry convened with witnesses and hostel warden."
+      },
+      {
+        "date": "2026-09-20T16:05:00.000Z",
+        "message": "Action finalized: Suspension from hostel executed and formal undertaking recorded. Complainant provided security escort."
+      }
+    ],
+    "complainantMessages": []
+  },
+  {
+    "id": "c-1002",
+    "trackingId": "IARE-ARC-2026-7734",
+    "pin": "5128",
+    "isAnonymous": true,
+    "complainant": {
+      "residenceType": "Day Scholar"
+    },
+    "incident": {
+      "date": "2026-09-21",
+      "time": "16:40",
+      "locationCategory": "College Bus Transit",
+      "exactLocation": "College Bus Route #24 (Miyapur to Dundigal)",
+      "category": "Extortion / Forcing to Buy Food & Seat Deprivation",
+      "severity": "Medium",
+      "description": "During the evening return journey, seniors occupying the rear 3 rows repeatedly pushed junior students out of their reserved window seats and demanded money to buy cold drinks and snacks at the outer ring road junction stop.",
+      "accusedDetails": "2 students regularly commuting on Route 24, 2nd year ECE/IT",
+      "witnesses": "Bus driver and fellow commuters on Route 24",
+      "attachments": []
+    },
+    "status": "Under Investigation",
+    "priority": "Medium",
+    "createdAt": "2026-09-21T18:20:00.000Z",
+    "updatedAt": "2026-09-22T10:15:00.000Z",
+    "assignedTo": "Prof. B. Anand (Transport Incharge)",
+    "timeline": [
+      {
+        "stage": "Submitted",
+        "title": "Anonymous Report Registered",
+        "timestamp": "2026-09-21T18:20:00.000Z",
+        "detail": "Anonymous grievance received and encrypted under tracking code IARE-ARC-2026-7734.",
+        "author": "System"
+      },
+      {
+        "stage": "Triaged",
+        "title": "Assigned to Transport Vigilance",
+        "timestamp": "2026-09-22T08:30:00.000Z",
+        "detail": "Route #24 bus manifest requested. Faculty escort assigned to accompany Route #24 starting today evening.",
+        "author": "Anti-Ragging Squad"
+      },
+      {
+        "stage": "Inquiry in Progress",
+        "title": "Bus Driver & Coordinator Interview",
+        "timestamp": "2026-09-22T10:15:00.000Z",
+        "detail": "Statements recorded from Route 24 driver and student bus representative. Accused suspects shortlisted for proctorial verification.",
+        "author": "Prof. B. Anand"
+      }
+    ],
+    "inquiryNotes": "Squad member in plain clothes assigned to Route 24 bus today at 4:30 PM. Final decision pending identification.",
+    "publicUpdates": [
+      {
+        "date": "2026-09-22T08:45:00.000Z",
+        "message": "Your anonymous grievance has been taken up with highest urgency. Faculty escort deployed on Route 24."
+      }
+    ],
+    "complainantMessages": []
+  },
+  {
+    "id": "c-1003",
+    "trackingId": "IARE-ARC-2026-9205",
+    "pin": "8412",
+    "isAnonymous": false,
+    "complainant": {
+      "fullName": "Meghana S.",
+      "rollNumber": "24951A6635",
+      "department": "Artificial Intelligence & Machine Learning",
+      "year": "1st Year",
+      "phone": "+91 97001 22334",
+      "email": "meghana.aiml24@iare.ac.in",
+      "residenceType": "Day Scholar"
+    },
+    "incident": {
+      "date": "2026-09-22",
+      "time": "13:10",
+      "locationCategory": "Canteen / Food Court",
+      "exactLocation": "Central Canteen outdoor shaded gazebo",
+      "category": "Verbal Harassment & Mocking Accent",
+      "severity": "Low",
+      "description": "While sitting with friends in the canteen gazebo during lunch hour, two seniors made derogatory remarks regarding our regional background and native language accent, and commanded us to repeat tongue-twisters to be allowed to sit there.",
+      "accusedDetails": "One tall male student in blue college hoodie and one student with black backpack",
+      "witnesses": "Cafeteria billing staff & friends",
+      "attachments": []
+    },
+    "status": "Pending",
+    "priority": "Medium",
+    "createdAt": "2026-09-22T15:00:00.000Z",
+    "updatedAt": "2026-09-22T15:00:00.000Z",
+    "assignedTo": "Unassigned",
+    "timeline": [
+      {
+        "stage": "Submitted",
+        "title": "Complaint Logged",
+        "timestamp": "2026-09-22T15:00:00.000Z",
+        "detail": "Grievance received. Awaiting assignment to Canteen Vigilance Squad.",
+        "author": "System"
+      }
+    ],
+    "inquiryNotes": "CCTV camera #14 (Canteen Gazebo entrance) footage requested for 13:00 - 13:30 window.",
+    "publicUpdates": [
+      {
+        "date": "2026-09-22T15:00:00.000Z",
+        "message": "Your complaint has been queued for immediate triage by the Anti-Ragging squad."
+      }
+    ],
+    "complainantMessages": []
+  }
+]

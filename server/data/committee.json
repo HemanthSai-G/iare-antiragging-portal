@@ -1,0 +1,188 @@
+{
+  "institution": {
+    "name": "Institute of Aeronautical Engineering",
+    "acronym": "IARE",
+    "status": "Autonomous Institute, Approved by AICTE, Affiliated to JNTUH",
+    "accreditation": "NAAC 'A++' Grade | NIRF Ranked | NBA Accredited",
+    "address": "Dundigal, Gandimaisamma Mandal, Medchal-Malkajgiri District, Hyderabad - 500043, Telangana, India",
+    "website": "https://www.iare.ac.in",
+    "phone": "+91 08418 257181 / 82",
+    "email": "antiragging@iare.ac.in"
+  },
+  "emergencyHotlines": [
+    {
+      "name": "National Anti-Ragging Toll-Free Helpline",
+      "number": "1800-180-5522",
+      "available": "24x7 Toll Free",
+      "type": "National",
+      "email": "helpline@antiragging.in"
+    },
+    {
+      "name": "IARE Campus Security Control Room",
+      "number": "+91 99858 21444",
+      "available": "24x7 Immediate Campus Dispatch",
+      "type": "Campus",
+      "email": "security@iare.ac.in"
+    },
+    {
+      "name": "Dean of Student Affairs & Anti-Ragging Head",
+      "number": "+91 94404 53210",
+      "available": "Immediate Grievance Escort",
+      "type": "Campus",
+      "email": "dean.studentaffairs@iare.ac.in"
+    },
+    {
+      "name": "Dundigal Police Station (Inspector / SHO)",
+      "number": "040-23468355",
+      "mobile": "+91 94906 17188",
+      "available": "Local Jurisdiction Police Support",
+      "type": "Police",
+      "email": "shodundigal@cyb.tspolice.gov.in"
+    },
+    {
+      "name": "Emergency Police & Unified Rescue",
+      "number": "112 / 100",
+      "available": "Government Emergency Dispatch",
+      "type": "Police"
+    },
+    {
+      "name": "SHE Teams / Women Protection Cell (Cyberabad)",
+      "number": "+91 94906 17444",
+      "available": "Confidential Cyberabad Police Support",
+      "type": "Specialized"
+    }
+  ],
+  "committeeMembers": [
+    {
+      "id": "cm-01",
+      "name": "Dr. L V Narasimha Prasad",
+      "designation": "Chairman (Principal, IARE)",
+      "role": "Chairman",
+      "phone": "+91 94901 23456",
+      "email": "principal@iare.ac.in",
+      "office": "Principal Secretariat, Administrative Block"
+    },
+    {
+      "id": "cm-02",
+      "name": "Prof. M. Ramesh",
+      "designation": "Vice-Chairman & Dean, Student Affairs",
+      "role": "Vice-Chairman / Nodal Officer",
+      "phone": "+91 94404 53210",
+      "email": "dean.studentaffairs@iare.ac.in",
+      "office": "Room 104, Bharadwaja Block"
+    },
+    {
+      "id": "cm-03",
+      "name": "Dr. K. Srinivas",
+      "designation": "Professor & Head, Aeronautical Engineering",
+      "role": "Faculty Member",
+      "phone": "+91 98480 11223",
+      "email": "hod.aero@iare.ac.in",
+      "office": "Sarabhai Block, 2nd Floor"
+    },
+    {
+      "id": "cm-04",
+      "name": "Dr. G. Venkata Ramana",
+      "designation": "Professor & Head, Computer Science & Engineering",
+      "role": "Faculty Member",
+      "phone": "+91 98482 44556",
+      "email": "hod.cse@iare.ac.in",
+      "office": "Aryabhata Block, 3rd Floor"
+    },
+    {
+      "id": "cm-05",
+      "name": "Dr. P. Sridhar",
+      "designation": "Professor & Head, Electronics & Communication (ECE)",
+      "role": "Faculty Member",
+      "phone": "+91 98485 77889",
+      "email": "hod.ece@iare.ac.in",
+      "office": "Sir MV Block, 1st Floor"
+    },
+    {
+      "id": "cm-06",
+      "name": "Sri K. Shankaraiah",
+      "designation": "Inspector of Police / SHO, Dundigal PS",
+      "role": "Police Administration Representative",
+      "phone": "+91 94906 17188",
+      "email": "shodundigal@cyb.tspolice.gov.in",
+      "office": "Dundigal Police Station, Outer Ring Road"
+    },
+    {
+      "id": "cm-07",
+      "name": "Sri V. Mohan Reddy",
+      "designation": "Chief Warden, IARE Boys Hostels",
+      "role": "Hostel Administration",
+      "phone": "+91 99854 33211",
+      "email": "warden.boys@iare.ac.in",
+      "office": "Kalam Hostel Residence"
+    },
+    {
+      "id": "cm-08",
+      "name": "Dr. Ch. Anuradha",
+      "designation": "Chief Warden, IARE Girls Hostels",
+      "role": "Hostel Administration",
+      "phone": "+91 99854 33212",
+      "email": "warden.girls@iare.ac.in",
+      "office": "Kalpana Chawla Hostel Residence"
+    },
+    {
+      "id": "cm-09",
+      "name": "Smt. Sandhya Rani",
+      "designation": "President, Youth Awakening Society (NGO)",
+      "role": "Civil Society / NGO Representative",
+      "phone": "+91 98490 66778",
+      "email": "sandhya.yas@gmail.com",
+      "office": "Kukatpally, Hyderabad"
+    },
+    {
+      "id": "cm-10",
+      "name": "Sri B. Sudhakar Rao",
+      "designation": "Representative of Parents (B.Tech 1st Year Parent)",
+      "role": "Parent Representative",
+      "phone": "+91 93910 88234",
+      "email": "bsudhakar.parent@gmail.com",
+      "office": "Miyapur, Hyderabad"
+    },
+    {
+      "id": "cm-11",
+      "name": "Rahul Sharma (Roll No: 23951A0582)",
+      "designation": "Student Representative (General Council)",
+      "role": "Senior Student Representative",
+      "phone": "+91 91234 56789",
+      "email": "rahul.23cse@iare.ac.in",
+      "office": "Student Council Desk"
+    },
+    {
+      "id": "cm-12",
+      "name": "Ananya Reddy (Roll No: 24951A6720)",
+      "designation": "Fresher Student Representative",
+      "role": "Junior Student Representative",
+      "phone": "+91 91234 56790",
+      "email": "ananya.24ds@iare.ac.in",
+      "office": "Student Council Desk"
+    }
+  ],
+  "antiRaggingSquads": [
+    {
+      "zone": "Hostel Complex & Dining Area",
+      "incharge": "Sri V. Mohan Reddy & Squad Beta",
+      "timing": "6:00 PM - 11:30 PM (Daily Night Patrol)",
+      "contact": "+91 99854 33211",
+      "description": "Continuous vigil across Kalam Boys Hostel and Kalpana Chawla Girls Hostel premises and cafeteria."
+    },
+    {
+      "zone": "College Bus Fleet & Transit Points",
+      "incharge": "Prof. B. Anand (Transport Incharge)",
+      "timing": "7:30 AM - 9:30 AM & 4:00 PM - 6:00 PM",
+      "contact": "+91 98480 55122",
+      "description": "Surveillance across 65 college bus routes across Hyderabad and Secunderabad, bus stops and boarding gates."
+    },
+    {
+      "zone": "Academic Corridors & Canteen Quadrangle",
+      "incharge": "Dr. K. Srinivas & Discipline Committee",
+      "timing": "8:30 AM - 4:30 PM",
+      "contact": "+91 98480 11223",
+      "description": "Physical squad stationed near Central Canteen, Library corridor, Sarabhai block, and indoor sports arena."
+    }
+  ]
+}
